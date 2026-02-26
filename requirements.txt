@@ -1,0 +1,6 @@
+# Jerico runtime dependencies
+# Install with: pip install -r requirements.txt
+
+argon2-cffi>=21.3.0    # Argon2id key derivation
+pycryptodome>=3.18.0   # AES-256-GCM encryption
+python-dotenv>=1.0.0   # Load configuration from .env
